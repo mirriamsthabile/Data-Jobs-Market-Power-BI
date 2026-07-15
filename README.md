@@ -1,4 +1,6 @@
-Data Jobs Dashboard (Power BI)
+Data Jobs Dashboard 
+
+![Data Jobs Dashboard](Data%20Jobs%20Power%20BI%20Dashboard.png)
 
 An interactive dashboard exploring 2024 data science job postings — job titles, salaries, 
 required skills, and location — built to help job seekers quickly identify market trends 
